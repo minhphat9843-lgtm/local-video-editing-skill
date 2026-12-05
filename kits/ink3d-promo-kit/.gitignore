@@ -1,0 +1,15 @@
+node_modules/
+work/
+out/
+build/
+_work/
+.DS_Store
+*.log
+.env
+.env.*
+template/public/audio/
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac

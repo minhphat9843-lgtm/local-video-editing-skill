@@ -1,0 +1,8 @@
+node_modules
+out
+build
+preview/.cache
+preview/bundle.js
+_work_pskp_mix.wav
+_work/
+_mix_tmp.wav
